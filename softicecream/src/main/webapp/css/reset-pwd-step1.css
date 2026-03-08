@@ -1,0 +1,109 @@
+@charset "UTF-8";
+    body{
+        font-family: Arial, sans-serif;
+        margin: 0;
+        height: 100vh;
+        background: #f2f3f5; 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container{
+        background: #ffffff; 
+        width: 800px;
+        height: 450px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container__div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    h1{
+        margin-top: 50px;
+        color: #333;
+    }
+
+    h4{
+        margin: 8px 0 30px 0;
+        color: #555;
+    }
+
+	.input-box {
+    position: relative;
+    margin-bottom: 15px;
+    width: 320px;
+}
+
+.input-box i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 12px 12px 40px; 
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.input-box input:focus {
+    outline: none;
+    border-color: #2f3a56;
+    box-shadow: 0 0 4px rgba(47,58,86,0.2);
+}
+
+    input[type="text"]:focus{
+        outline: none;
+        border-color: #2f3a56; 
+        box-shadow: 0 0 4px rgba(47,58,86,0.2);
+    }
+
+    /* 다음 버튼 */
+    #nextBtn{
+        width: 320px;
+        padding: 14px;
+        border-radius: 8px;
+        border: none;
+        background-color: #2f3a56; 
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.2s;
+    }
+
+    #nextBtn:hover{
+        background-color: #242d44;
+    }
+
+    /* footer */
+    .footerBtns{
+        margin-top: 18px;
+        text-align:center;
+        font-size: 13px;
+        color: #444;
+    }
+
+    .footerBtns a{
+        color: #2f3a56;
+        font-weight: 600;
+        text-decoration: none;
+    }

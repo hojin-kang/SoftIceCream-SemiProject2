@@ -1,0 +1,167 @@
+@charset "UTF-8";
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+    background: #f2f3f5; 
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.container{
+    background: #ffffff;
+    width: 800px;
+    height: 450px;
+    display:flex;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    border-radius:15px;
+}
+
+.left-pannel{
+    flex:1;
+    background: #f7f7f8; 
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#social-text{
+    margin-top: 5px;
+    color: #555;
+    text-align: center;
+}
+
+.right-pannel{
+    flex:1;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px; 
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:15px;
+}
+
+.input-box i{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777; 
+    font-size:16px;
+}
+
+.input-box input{
+    width:100%;
+    padding: 10px 10px 10px 35px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+    box-sizing:border-box;
+    background: #fff;
+}
+
+
+.input-box input:focus{
+    outline: none;
+    border: 1px solid #2f3a56; 
+    box-shadow: 0 0 4px rgba(47, 58, 86, 0.2); 
+}
+
+#btnCTN{
+    margin-top: 5px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2f3a56; 
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#btnCTN:hover{
+    background:#242d44; 
+}
+
+.footer{
+    font-size:13px;
+    margin-top:5px;
+    color:#444;
+    text-align:center;
+    cursor:pointer;
+    padding:3px;
+}
+
+.footer a{
+    text-decoration:none;
+    color:#444;
+}
+
+.footer:hover{
+    font-weight: bold;
+}
+
+h2{
+    margin-top:50px;
+    text-align: center;
+    color: #333;
+}
+
+#profile-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: white;
+    padding: 10px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.08); 
+}
+
+#createacc{
+    font-size:18px;
+}
+	
+	
+	
+
+.login-footer-row {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    width: 100%; 
+    margin-top: 10px;
+}
+
+.login-footer-row .remember-id{
+	font-size: 13px;
+    color: #444;
+}
+
+.login-footer-row .remember-id input {
+    margin-right: 5px; 
+    vertical-align: middle;
+}
+
+.login-footer-row a.forgot-link {
+    font-size: 13px;
+    color: #444;
+    text-decoration: none;
+}
+
+.login-footer-row a.forgot-link:hover {
+    font-weight: bold;
+}
